@@ -1,0 +1,128 @@
+{
+  "app_id": "ocis",
+  "name": "ownCloud Infinite Scale",
+  "image": "owncloud/ocis",
+  "tag": "8.2.4",
+  "pkg_version": "8.2.4",
+  "license": "Apache-2.0",
+  "copyright": "Copyright (c) ownCloud GmbH.",
+  "official_url": "https://github.com/owncloud/ocis",
+  "support_url": "https://github.com/owncloud/ocis/issues",
+  "icon_text": "oC",
+  "category": [
+    "Backup_Sync",
+    "Web_Services"
+  ],
+  "uid": 1000,
+  "gid": 1000,
+  "ui": {
+    "host_port": 19200,
+    "container_port": 9200,
+    "protocol": "https",
+    "path": "/"
+  },
+  "volumes": [
+    {
+      "host_subpath": "config",
+      "container_path": "/etc/ocis",
+      "note": "ocis.yaml (generated secrets), admin-password (mode 600), ocis-url (the address you open oCIS at)"
+    },
+    {
+      "host_subpath": "data",
+      "container_path": "/var/lib/ocis",
+      "note": "files, spaces, users and search index"
+    }
+  ],
+  "env": {
+    "OCIS_INSECURE": "true",
+    "PROXY_HTTP_ADDR": "0.0.0.0:9200",
+    "OCIS_LOG_LEVEL": "warn"
+  },
+  "init_script": "cfg=/etc/ocis\nif [ ! -s \"$cfg/ocis-url\" ]; then\n  printf '%s\\n' 'https://localhost:19200' > \"$cfg/ocis-url\"\nfi\nif [ ! -s \"$cfg/ocis.yaml\" ]; then\n  umask 077\n  p=$(cat /proc/sys/kernel/random/uuid | tr -d '\\n-' | head -c 24)\n  printf '%s\\n' \"$p\" > \"$cfg/admin-password\"\n  ocis init --insecure true --admin-password \"$p\" >/dev/null\nfi\nOCIS_URL=$(head -n 1 \"$cfg/ocis-url\" | tr -d ' \\r')\nexport OCIS_URL\nexec ocis server\n",
+  "healthcheck": {
+    "test": [
+      "CMD",
+      "curl",
+      "-fsk",
+      "-o",
+      "/dev/null",
+      "https://127.0.0.1:9200/status.php"
+    ],
+    "interval": "30s",
+    "timeout": "10s",
+    "retries": 5,
+    "start_period": "60s"
+  },
+  "limits": {
+    "cpus": "2.0",
+    "memory": "2048M"
+  },
+  "compose_notes": [
+    "oCIS must know the exact address users open in the browser (OCIS_URL, used by its built-in OpenID Connect login).",
+    "The wrapper reads it from config/ocis-url (default https://localhost:19200). Edit that file to https://<NAS-IP>:19200 and restart.",
+    "First start runs 'ocis init' with a random admin password saved to config/admin-password (mode 600). TLS uses oCIS's self-signed certificate."
+  ],
+  "summary": {
+    "en-us": "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed.",
+    "fr-fr": "ownCloud Infinite Scale (oCIS) est une plateforme moderne de synchronisation et de partage de fichiers : stockez, synchronisez et partagez fichiers et dossiers avec des espaces, des liens et des collaborateurs, depuis l'interface web ou les apps ownCloud de bureau et mobiles. Un seul binaire Go avec gestion des utilisateurs et connexion OpenID Connect intégrées, sans base de données.",
+    "zh-cn": "ownCloud Infinite Scale（oCIS）是现代化的文件同步与共享平台：通过网页界面或 ownCloud 桌面和移动应用，使用空间、链接和协作者存储、同步和共享文件与文件夹。单个 Go 程序，内置用户管理和 OpenID Connect 登录，无需数据库。",
+    "zh-hk": "ownCloud Infinite Scale（oCIS）是現代化的檔案同步與共享平台：透過網頁介面或 ownCloud 桌面和流動應用程式，使用空間、連結和協作者儲存、同步和共享檔案與資料夾。單一 Go 程式，內建使用者管理和 OpenID Connect 登入，無需資料庫。"
+  },
+  "important": {
+    "en-us": "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser."
+  },
+  "features_en": [
+    "File sync and share with personal and project spaces, public links and collaborators",
+    "Web UI plus ownCloud desktop, Android and iOS clients",
+    "Built-in user management and OpenID Connect sign-in",
+    "No database: metadata and files are stored on disk in the data folder"
+  ],
+  "usage_en": [
+    "After installation, open the app data folder (DockerAppData/ocis) with the TOS file manager and edit <code>config/ocis-url</code>: replace <code>https://localhost:19200</code> with the exact address you will use, for example <code>https://192.168.1.20:19200</code>. Restart the app from the App Center.",
+    "Open that address. The certificate is self-signed: accept the browser warning (or put oCIS behind a reverse proxy with a real certificate and set that URL instead).",
+    "Sign in as <code>admin</code> with the password in <code>config/admin-password</code>, change it, and create users in Admin settings.",
+    "Connect the ownCloud desktop or mobile apps to the same address."
+  ],
+  "privacy": {
+    "stored": [
+      "Files and folders you upload, spaces, shares and links, user accounts (password hashes), groups, and a search index; config/ocis.yaml holds generated service secrets."
+    ],
+    "network": [
+      "oCIS does not contact external services by default. Clients (browser, desktop and mobile apps) connect only to your NAS.",
+      "If you configure optional integrations (e.g. external identity provider, antivirus, office suites, SMTP notifications), data is exchanged with those services under your control.",
+      "Nothing is sent to the package author or to any analytics service."
+    ],
+    "security": [
+      "HTTPS is used between clients and oCIS (self-signed certificate by default).",
+      "A random admin password is generated on first start (config/admin-password, mode 600); oCIS secrets are generated by 'ocis init'."
+    ]
+  },
+  "smoke": {
+    "path": "/status.php",
+    "status": [
+      200
+    ],
+    "timeout_s": 240,
+    "checks": [
+      {
+        "path": "/.well-known/openid-configuration",
+        "status": [
+          200
+        ]
+      }
+    ],
+    "after_checks": [
+      {
+        "path": "/.well-known/openid-configuration",
+        "status": [
+          200
+        ]
+      }
+    ],
+    "persist_ignore_re": "^data/nats/"
+  },
+  "publisher": "Venel",
+  "github_owner": "v3nel",
+  "upstream_version": "8.2.4",
+  "extra_ports": []
+}

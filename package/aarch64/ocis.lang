@@ -1,0 +1,181 @@
+[zh-cn]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale（oCIS）是现代化的文件同步与共享平台：通过网页界面或 ownCloud 桌面和移动应用，使用空间、链接和协作者存储、同步和共享文件与文件夹。单个 Go 程序，内置用户管理和 OpenID Connect 登录，无需数据库。 开源软件，采用 Apache-2.0 许可证。 支持：https://github.com/owncloud/ocis/issues"
+release_note = "1. 软件包 8.2.4（ownCloud Infinite Scale 8.2.4）。</br>2. 隐私政策：https://v3nel.github.io/tos-ocis/</br>3. 网页界面：https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. 网页界面：https://<NAS-IP>:19200 需要 DockerEngine。 以非 root 用户（UID 1000）运行。 数据保存在应用数据目录 DockerAppData/ocis。 隐私政策：https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[zh-hk]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale（oCIS）是現代化的檔案同步與共享平台：透過網頁介面或 ownCloud 桌面和流動應用程式，使用空間、連結和協作者儲存、同步和共享檔案與資料夾。單一 Go 程式，內建使用者管理和 OpenID Connect 登入，無需資料庫。 開源軟件，採用 Apache-2.0 授權條款。 支援：https://github.com/owncloud/ocis/issues"
+release_note = "1. 軟件包 8.2.4（ownCloud Infinite Scale 8.2.4）。</br>2. 私隱政策：https://v3nel.github.io/tos-ocis/</br>3. 網頁介面：https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. 網頁介面：https://<NAS-IP>:19200 需要 DockerEngine。 以非 root 使用者（UID 1000）執行。 資料儲存在應用程式資料目錄 DockerAppData/ocis。 私隱政策：https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[en-us]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Open-source software, licensed under Apache-2.0. Support: https://github.com/owncloud/ocis/issues"
+release_note = "1. Package 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Privacy policy: https://v3nel.github.io/tos-ocis/</br>3. Web interface: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Web interface: https://<NAS-IP>:19200 Requires DockerEngine. Runs as a non-root user (UID 1000). Data is stored in the application data folder DockerAppData/ocis. Privacy policy: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[ko-kr]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. 오픈 소스 소프트웨어, Apache-2.0 라이선스. 지원: https://github.com/owncloud/ocis/issues"
+release_note = "1. 패키지 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. 개인정보 처리방침: https://v3nel.github.io/tos-ocis/</br>3. 웹 인터페이스: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. 웹 인터페이스: https://<NAS-IP>:19200 DockerEngine이 필요합니다. root가 아닌 사용자(UID 1000)로 실행됩니다. 데이터는 앱 데이터 폴더 DockerAppData/ocis에 저장됩니다. 개인정보 처리방침: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[ja-jp]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. オープンソースソフトウェア（Apache-2.0 ライセンス）。 サポート：https://github.com/owncloud/ocis/issues"
+release_note = "1. パッケージ 8.2.4（ownCloud Infinite Scale 8.2.4）。</br>2. プライバシーポリシー：https://v3nel.github.io/tos-ocis/</br>3. Web インターフェース：https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Web インターフェース：https://<NAS-IP>:19200 DockerEngine が必要です。 非 root ユーザー（UID 1000）で実行されます。 データはアプリデータフォルダー DockerAppData/ocis に保存されます。 プライバシーポリシー：https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[de-de]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Open-Source-Software unter der Apache-2.0-Lizenz. Support: https://github.com/owncloud/ocis/issues"
+release_note = "1. Paket 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Datenschutzerklärung: https://v3nel.github.io/tos-ocis/</br>3. Weboberfläche: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Weboberfläche: https://<NAS-IP>:19200 Erfordert DockerEngine. Läuft als Nicht-Root-Benutzer (UID 1000). Die Daten liegen im App-Datenordner DockerAppData/ocis. Datenschutzerklärung: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[fr-fr]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) est une plateforme moderne de synchronisation et de partage de fichiers : stockez, synchronisez et partagez fichiers et dossiers avec des espaces, des liens et des collaborateurs, depuis l'interface web ou les apps ownCloud de bureau et mobiles. Un seul binaire Go avec gestion des utilisateurs et connexion OpenID Connect intégrées, sans base de données. Logiciel libre sous licence Apache-2.0. Assistance : https://github.com/owncloud/ocis/issues"
+release_note = "1. Paquet 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Politique de confidentialité : https://v3nel.github.io/tos-ocis/</br>3. Interface web : https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Interface web : https://<NAS-IP>:19200 Nécessite DockerEngine. S'exécute avec un utilisateur non root (UID 1000). Les données sont stockées dans le dossier de données de l'application DockerAppData/ocis. Politique de confidentialité : https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[it-it]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Software open source con licenza Apache-2.0. Supporto: https://github.com/owncloud/ocis/issues"
+release_note = "1. Pacchetto 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Informativa sulla privacy: https://v3nel.github.io/tos-ocis/</br>3. Interfaccia web: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Interfaccia web: https://<NAS-IP>:19200 Richiede DockerEngine. Viene eseguito come utente non root (UID 1000). I dati sono salvati nella cartella dati dell'app DockerAppData/ocis. Informativa sulla privacy: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[es-es]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Software de código abierto con licencia Apache-2.0. Soporte: https://github.com/owncloud/ocis/issues"
+release_note = "1. Paquete 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Política de privacidad: https://v3nel.github.io/tos-ocis/</br>3. Interfaz web: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Interfaz web: https://<NAS-IP>:19200 Requiere DockerEngine. Se ejecuta como usuario no root (UID 1000). Los datos se guardan en la carpeta de datos de la aplicación DockerAppData/ocis. Política de privacidad: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[hu-hu]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Nyílt forráskódú szoftver, Apache-2.0 licenc. Támogatás: https://github.com/owncloud/ocis/issues"
+release_note = "1. Csomag 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Adatvédelmi irányelvek: https://v3nel.github.io/tos-ocis/</br>3. Webes felület: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Webes felület: https://<NAS-IP>:19200 DockerEngine szükséges. Nem root felhasználóként fut (UID 1000). Az adatok az alkalmazás adatmappájában vannak: DockerAppData/ocis. Adatvédelmi irányelvek: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[pl-pl]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Oprogramowanie open source na licencji Apache-2.0. Wsparcie: https://github.com/owncloud/ocis/issues"
+release_note = "1. Pakiet 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Polityka prywatności: https://v3nel.github.io/tos-ocis/</br>3. Interfejs WWW: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Interfejs WWW: https://<NAS-IP>:19200 Wymaga DockerEngine. Działa jako użytkownik inny niż root (UID 1000). Dane są przechowywane w folderze danych aplikacji DockerAppData/ocis. Polityka prywatności: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[tr-tr]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Apache-2.0 lisanslı açık kaynak yazılım. Destek: https://github.com/owncloud/ocis/issues"
+release_note = "1. Paket 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Gizlilik politikası: https://v3nel.github.io/tos-ocis/</br>3. Web arayüzü: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Web arayüzü: https://<NAS-IP>:19200 DockerEngine gerektirir. Root olmayan bir kullanıcıyla (UID 1000) çalışır. Veriler uygulama veri klasöründe saklanır: DockerAppData/ocis. Gizlilik politikası: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[ru-ru]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Программное обеспечение с открытым исходным кодом, лицензия Apache-2.0. Поддержка: https://github.com/owncloud/ocis/issues"
+release_note = "1. Пакет 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Политика конфиденциальности: https://v3nel.github.io/tos-ocis/</br>3. Веб-интерфейс: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Веб-интерфейс: https://<NAS-IP>:19200 Требуется DockerEngine. Работает от имени пользователя без прав root (UID 1000). Данные хранятся в папке данных приложения DockerAppData/ocis. Политика конфиденциальности: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[pt-pt]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Software de código aberto com licença Apache-2.0. Suporte: https://github.com/owncloud/ocis/issues"
+release_note = "1. Pacote 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Política de privacidade: https://v3nel.github.io/tos-ocis/</br>3. Interface web: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Interface web: https://<NAS-IP>:19200 Requer o DockerEngine. É executado como utilizador não root (UID 1000). Os dados são guardados na pasta de dados da aplicação DockerAppData/ocis. Política de privacidade: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[cs-cz]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Open-source software s licencí Apache-2.0. Podpora: https://github.com/owncloud/ocis/issues"
+release_note = "1. Balíček 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Zásady ochrany osobních údajů: https://v3nel.github.io/tos-ocis/</br>3. Webové rozhraní: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Webové rozhraní: https://<NAS-IP>:19200 Vyžaduje DockerEngine. Běží jako uživatel bez oprávnění root (UID 1000). Data jsou uložena ve složce dat aplikace DockerAppData/ocis. Zásady ochrany osobních údajů: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[da-dk]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Open source-software under Apache-2.0-licensen. Support: https://github.com/owncloud/ocis/issues"
+release_note = "1. Pakke 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Privatlivspolitik: https://v3nel.github.io/tos-ocis/</br>3. Webgrænseflade: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Webgrænseflade: https://<NAS-IP>:19200 Kræver DockerEngine. Kører som en ikke-root-bruger (UID 1000). Data gemmes i appens datamappe DockerAppData/ocis. Privatlivspolitik: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[nl-nl]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Opensourcesoftware onder de Apache-2.0-licentie. Ondersteuning: https://github.com/owncloud/ocis/issues"
+release_note = "1. Pakket 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Privacybeleid: https://v3nel.github.io/tos-ocis/</br>3. Webinterface: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Webinterface: https://<NAS-IP>:19200 Vereist DockerEngine. Draait als niet-rootgebruiker (UID 1000). Gegevens staan in de app-gegevensmap DockerAppData/ocis. Privacybeleid: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[nb-no]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Åpen kildekode-programvare under Apache-2.0-lisensen. Støtte: https://github.com/owncloud/ocis/issues"
+release_note = "1. Pakke 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Personvernerklæring: https://v3nel.github.io/tos-ocis/</br>3. Webgrensesnitt: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Webgrensesnitt: https://<NAS-IP>:19200 Krever DockerEngine. Kjører som en ikke-root-bruker (UID 1000). Data lagres i appens datamappe DockerAppData/ocis. Personvernerklæring: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[sv-se]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Programvara med öppen källkod under Apache-2.0-licensen. Support: https://github.com/owncloud/ocis/issues"
+release_note = "1. Paket 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Integritetspolicy: https://v3nel.github.io/tos-ocis/</br>3. Webbgränssnitt: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Webbgränssnitt: https://<NAS-IP>:19200 Kräver DockerEngine. Körs som en användare utan root (UID 1000). Data lagras i appens datamapp DockerAppData/ocis. Integritetspolicy: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[el-gr]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Λογισμικό ανοιχτού κώδικα με άδεια Apache-2.0. Υποστήριξη: https://github.com/owncloud/ocis/issues"
+release_note = "1. Πακέτο 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Πολιτική απορρήτου: https://v3nel.github.io/tos-ocis/</br>3. Διεπαφή web: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Διεπαφή web: https://<NAS-IP>:19200 Απαιτεί DockerEngine. Εκτελείται ως χρήστης χωρίς δικαιώματα root (UID 1000). Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής DockerAppData/ocis. Πολιτική απορρήτου: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[ro-ro]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Software open source sub licența Apache-2.0. Asistență: https://github.com/owncloud/ocis/issues"
+release_note = "1. Pachet 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Politica de confidențialitate: https://v3nel.github.io/tos-ocis/</br>3. Interfață web: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Interfață web: https://<NAS-IP>:19200 Necesită DockerEngine. Rulează ca utilizator non-root (UID 1000). Datele sunt stocate în folderul de date al aplicației DockerAppData/ocis. Politica de confidențialitate: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[th-th]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. ซอฟต์แวร์โอเพนซอร์ส ใช้สัญญาอนุญาต Apache-2.0 การสนับสนุน: https://github.com/owncloud/ocis/issues"
+release_note = "1. แพ็กเกจ 8.2.4 (ownCloud Infinite Scale 8.2.4)</br>2. นโยบายความเป็นส่วนตัว: https://v3nel.github.io/tos-ocis/</br>3. เว็บอินเทอร์เฟซ: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. เว็บอินเทอร์เฟซ: https://<NAS-IP>:19200 ต้องใช้ DockerEngine ทำงานด้วยผู้ใช้ที่ไม่ใช่ root (UID 1000) ข้อมูลถูกเก็บไว้ในโฟลเดอร์ข้อมูลแอป DockerAppData/ocis นโยบายความเป็นส่วนตัว: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[vi-vn]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Phần mềm mã nguồn mở, giấy phép Apache-2.0. Hỗ trợ: https://github.com/owncloud/ocis/issues"
+release_note = "1. Gói 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Chính sách quyền riêng tư: https://v3nel.github.io/tos-ocis/</br>3. Giao diện web: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Giao diện web: https://<NAS-IP>:19200 Cần DockerEngine. Chạy dưới người dùng không phải root (UID 1000). Dữ liệu được lưu trong thư mục dữ liệu ứng dụng DockerAppData/ocis. Chính sách quyền riêng tư: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[id-id]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. Perangkat lunak sumber terbuka dengan lisensi Apache-2.0. Dukungan: https://github.com/owncloud/ocis/issues"
+release_note = "1. Paket 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. Kebijakan privasi: https://v3nel.github.io/tos-ocis/</br>3. Antarmuka web: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. Antarmuka web: https://<NAS-IP>:19200 Memerlukan DockerEngine. Berjalan sebagai pengguna non-root (UID 1000). Data disimpan di folder data aplikasi DockerAppData/ocis. Kebijakan privasi: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[ar-sa]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. برنامج مفتوح المصدر بترخيص Apache-2.0. الدعم: https://github.com/owncloud/ocis/issues"
+release_note = "1. الحزمة 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. سياسة الخصوصية: https://v3nel.github.io/tos-ocis/</br>3. واجهة الويب: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. واجهة الويب: https://<NAS-IP>:19200 يتطلب DockerEngine. يعمل كمستخدم غير root (UID 1000). تُحفظ البيانات في مجلد بيانات التطبيق DockerAppData/ocis. سياسة الخصوصية: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."
+
+[he-il]
+name = "ownCloud Infinite Scale"
+auth = "Venel"
+descript = "ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed. תוכנת קוד פתוח ברישיון Apache-2.0. תמיכה: https://github.com/owncloud/ocis/issues"
+release_note = "1. חבילה 8.2.4 (ownCloud Infinite Scale 8.2.4).</br>2. מדיניות פרטיות: https://v3nel.github.io/tos-ocis/</br>3. ממשק אינטרנט: https://<NAS-IP>:19200"
+important = "Required before first use: edit config/ocis-url in the app data folder to https://<NAS-IP>:19200 (the exact address you open), then restart the app; the login only works at that address. Sign in as admin with the password in config/admin-password. The certificate is self-signed: accept it in your browser. ממשק אינטרנט: https://<NAS-IP>:19200 דורש DockerEngine. פועל כמשתמש שאינו root (UID 1000). הנתונים נשמרים בתיקיית נתוני האפליקציה DockerAppData/ocis. מדיניות פרטיות: https://v3nel.github.io/tos-ocis/ Copyright (c) ownCloud GmbH."

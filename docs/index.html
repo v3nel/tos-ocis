@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ownCloud Infinite Scale for TerraMaster TOS 7 — help and privacy policy</title>
+<style>
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px;line-height:1.55;color:#1f2937;background:#fff}
+h1{font-size:1.8em;margin-bottom:.2em}h2{margin-top:1.8em;border-bottom:1px solid #e5e7eb;padding-bottom:.2em}
+code,pre{background:#f3f4f6;border-radius:4px;padding:2px 5px;font-family:ui-monospace,Menlo,Consolas,monospace}
+nav a{margin-right:14px}.muted{color:#6b7280;font-size:.9em}
+</style>
+</head>
+<body>
+<h1>ownCloud Infinite Scale for TerraMaster TOS 7</h1>
+<p class="muted">Package 8.2.4 (upstream 8.2.4) · publisher Venel · license of the application: Apache-2.0</p>
+<nav><a href="#usage">How to use</a><a href="#details">Technical details</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a></nav>
+<p>ownCloud Infinite Scale (oCIS) is a modern file sync and share platform: store, sync and share files and folders with spaces, links and collaborators, from the web UI or the ownCloud desktop and mobile apps. Single Go binary with built-in user management and OpenID Connect login, no database needed.</p>
+<h2>Features</h2>
+<ul>
+<li>File sync and share with personal and project spaces, public links and collaborators</li>
+<li>Web UI plus ownCloud desktop, Android and iOS clients</li>
+<li>Built-in user management and OpenID Connect sign-in</li>
+<li>No database: metadata and files are stored on disk in the data folder</li>
+</ul>
+<h2 id="usage">How to use</h2>
+<ol>
+<li>Install DockerEngine from the TOS App Center if it is not installed yet, then install ownCloud Infinite Scale.</li>
+<li>Open the app from the TOS desktop or go to <code>https://&lt;NAS-IP&gt;:19200</code>.</li>
+<li>After installation, open the app data folder (DockerAppData/ocis) with the TOS file manager and edit <code>config/ocis-url</code>: replace <code>https://localhost:19200</code> with the exact address you will use, for example <code>https://192.168.1.20:19200</code>. Restart the app from the App Center.</li>
+<li>Open that address. The certificate is self-signed: accept the browser warning (or put oCIS behind a reverse proxy with a real certificate and set that URL instead).</li>
+<li>Sign in as <code>admin</code> with the password in <code>config/admin-password</code>, change it, and create users in Admin settings.</li>
+<li>Connect the ownCloud desktop or mobile apps to the same address.</li>
+</ol>
+<h2 id="details">Technical details</h2>
+<ul>
+<li>Docker image: <code>owncloud/ocis:8.2.4</code> from Docker Hub, pinned by digest for x86_64 and aarch64.</li>
+<li>Runs as non-root UID:GID <code>1000:1000</code>; no privileged mode, no host network.</li>
+<li>Ports (NAS → container):<ul>
+<li>19200 → 9200 (web interface, https)</li>
+</ul></li>
+<li>Data folders (NAS → container):<ul>
+<li>DockerAppData/ocis/config → /etc/ocis</li>
+<li>DockerAppData/ocis/data → /var/lib/ocis</li>
+</ul></li>
+<li>No timezone is forced: the app uses the NAS timezone.</li>
+</ul>
+<h2 id="privacy">Privacy policy</h2>
+<p class="muted">Last updated: 2026-12-17. The same text is kept in <a href="https://github.com/v3nel/tos-ocis/blob/main/PRIVACY.md">PRIVACY.md</a>.</p>
+<h3>1. Who is responsible</h3>
+<p>The app is self-hosted on your NAS. You are the only controller of its data. The package author (Venel) runs no server for it and receives no data: no telemetry, analytics or crash reports are added.</p>
+<h3>2. What is stored, and where</h3>
+<ul>
+<li>Files and folders you upload, spaces, shares and links, user accounts (password hashes), groups, and a search index; config/ocis.yaml holds generated service secrets.</li>
+<li>DockerAppData/ocis/config (mounted at /etc/ocis): ocis.yaml (generated secrets), admin-password (mode 600), ocis-url (the address you open oCIS at)</li>
+<li>DockerAppData/ocis/data (mounted at /var/lib/ocis): files, spaces, users and search index</li>
+</ul>
+<h3>3. Retention period</h3>
+<p>Data is kept on your NAS until you delete it in the application or remove the application data folder. Container logs are rotated automatically (3 files of 10 MB). Uninstalling keeps the data folder unless you choose to delete the application data; then it is removed.</p>
+<h3>4. Your rights</h3>
+<p>You can access, export, correct and delete the data directly: with the TOS file manager (folder DockerAppData/ocis), inside the application, or by uninstalling with "delete data". If other people use your instance, you answer their requests (GDPR articles 15 to 21 where they apply).</p>
+<h3>5. Security measures</h3>
+<ul>
+<li>The containers run as a non-root user (UID:GID 1000:1000), with all Linux capabilities dropped and no-new-privileges set.</li>
+<li>No privileged mode, no host network, no Docker socket and no reserved TOS system port are used.</li>
+<li>The image is pulled from Docker Hub and pinned by digest (owncloud/ocis:8.2.4).</li>
+<li>HTTPS is used between clients and oCIS (self-signed certificate by default).</li>
+<li>A random admin password is generated on first start (config/admin-password, mode 600); oCIS secrets are generated by &#x27;ocis init&#x27;.</li>
+<li>Keep the NAS and the app updated, use strong passwords, and do not expose the port to the Internet without an HTTPS reverse proxy.</li>
+</ul>
+<h3>6. Sharing with third parties</h3>
+<p>The package shares nothing. Network connections made by the application:</p>
+<ul>
+<li>oCIS does not contact external services by default. Clients (browser, desktop and mobile apps) connect only to your NAS.</li>
+<li>If you configure optional integrations (e.g. external identity provider, antivirus, office suites, SMTP notifications), data is exchanged with those services under your control.</li>
+<li>Nothing is sent to the package author or to any analytics service.</li>
+</ul>
+<h3>7. Deletion channel and contact</h3>
+<ul>
+<li>Delete all data: App Center → ownCloud Infinite Scale → Uninstall → delete application data, or delete DockerAppData/ocis.</li>
+<li>Package or policy questions: <a href="https://github.com/v3nel/tos-ocis/issues">https://github.com/v3nel/tos-ocis/issues</a> (do not post personal data).</li>
+</ul>
+<h2 id="support">Support</h2>
+<ul>
+<li>Package: <a href="https://github.com/v3nel/tos-ocis">https://github.com/v3nel/tos-ocis</a></li>
+<li>Application (upstream): <a href="https://github.com/owncloud/ocis">https://github.com/owncloud/ocis</a> · issues: <a href="https://github.com/owncloud/ocis/issues">https://github.com/owncloud/ocis/issues</a></li>
+</ul>
+</body>
+</html>

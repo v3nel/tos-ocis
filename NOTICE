@@ -1,0 +1,9 @@
+This repository packages ownCloud Infinite Scale for TerraMaster TOS 7.
+
+ownCloud Infinite Scale: https://github.com/owncloud/ocis
+License of ownCloud Infinite Scale: Apache-2.0. Copyright (c) ownCloud GmbH.
+The package does not modify or redistribute the application: it references the
+upstream Docker Hub image owncloud/ocis:8.2.4, pinned by digest.
+
+The packaging files in this repository (compose files, metadata, scripts,
+documentation) are MIT-licensed, see LICENSE.
