@@ -3,7 +3,7 @@
   "name": "ownCloud Infinite Scale",
   "image": "owncloud/ocis",
   "tag": "8.2.4",
-  "pkg_version": "8.2.4",
+  "pkg_version": "8.2.5",
   "license": "Apache-2.0",
   "copyright": "Copyright (c) ownCloud GmbH.",
   "official_url": "https://github.com/owncloud/ocis",
@@ -36,9 +36,12 @@
   "env": {
     "OCIS_INSECURE": "true",
     "PROXY_HTTP_ADDR": "0.0.0.0:9200",
-    "OCIS_LOG_LEVEL": "warn"
+    "OCIS_LOG_LEVEL": "warn",
+    "HOME": "/var/lib/ocis",
+    "OCIS_BASE_DATA_PATH": "/var/lib/ocis",
+    "OCIS_CONFIG_DIR": "/etc/ocis"
   },
-  "init_script": "cfg=/etc/ocis\nif [ ! -s \"$cfg/ocis-url\" ]; then\n  printf '%s\\n' 'https://localhost:19200' > \"$cfg/ocis-url\"\nfi\nif [ ! -s \"$cfg/ocis.yaml\" ]; then\n  umask 077\n  p=$(cat /proc/sys/kernel/random/uuid | tr -d '\\n-' | head -c 24)\n  printf '%s\\n' \"$p\" > \"$cfg/admin-password\"\n  ocis init --insecure true --admin-password \"$p\" >/dev/null\nfi\nOCIS_URL=$(head -n 1 \"$cfg/ocis-url\" | tr -d ' \\r')\nexport OCIS_URL\nexec ocis server\n",
+  "init_script": "cfg=/etc/ocis\nif [ ! -s \"$cfg/ocis-url\" ]; then\n  printf '%s\\n' 'https://localhost:19200' > \"$cfg/ocis-url\"\nfi\nif [ ! -s \"$cfg/ocis.yaml\" ]; then\n  umask 077\n  p=$(cat /proc/sys/kernel/random/uuid | tr -d '\\n-' | head -c 24)\n  printf '%s\\n' \"$p\" > \"$cfg/admin-password\"\n  chmod 600 \"$cfg/admin-password\"\n  ocis init --insecure true --admin-password \"$p\" >/dev/null\n  chmod 600 \"$cfg/ocis.yaml\"\nfi\nOCIS_URL=$(head -n 1 \"$cfg/ocis-url\" | tr -d ' \\r')\nexport OCIS_URL\nexec ocis server\n",
   "healthcheck": {
     "test": [
       "CMD",

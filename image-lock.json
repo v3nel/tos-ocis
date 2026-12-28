@@ -1,11 +1,11 @@
 {
   "app_id": "ocis",
-  "version": "8.2.4",
+  "version": "8.2.5",
   "license": "Apache-2.0",
   "repository": "owncloud/ocis",
   "tag": "8.2.4",
-  "index_digest": "sha256:63accabc8546ee6e7dc5c549b8247df5c2517c3dab59cacc08bb6339c288166c",
-  "resolved_on": "2026-12-17",
+  "index_digest": "sha256:36278f46e5ecffbd4fa48e6f544999b6b566627557d7c1c8fdd783460247abe1",
+  "resolved_on": "2026-12-28",
   "registry": "https://registry-1.docker.io/v2/owncloud/ocis/manifests/8.2.4",
   "user": "1000:1000",
   "ui": true,
@@ -17,11 +17,11 @@
   "platforms": {
     "x86_64": {
       "oci_architecture": "amd64",
-      "manifest_digest": "sha256:6fc36121889d278cf70d023b873965a9e7cd957635a55fa01fcc48ade981f765"
+      "manifest_digest": "sha256:3c88fb3d415ecc4bef6f77a596df3d25b40912da88a41c8ff322abe99917a9a5"
     },
     "aarch64": {
       "oci_architecture": "arm64",
-      "manifest_digest": "sha256:7b2a3efb7a9978d4bd1063f19d20ebbde90301979e55cdef8f8b193a656cc651"
+      "manifest_digest": "sha256:73bca6b0d0485dccf3b82a5bda5b73777d64db5f8932d284bcdf62d357b59c1b"
     }
   },
   "image_config": {

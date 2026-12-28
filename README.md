@@ -27,11 +27,11 @@ TOS 7 App Center package (Docker, x86_64 and aarch64) of [ownCloud Infinite Scal
 | Item | Value |
 |---|---|
 | App ID | ocis |
-| Package version | 8.2.4 |
+| Package version | 8.2.5 |
 | Image | owncloud/ocis:8.2.4 (Docker Hub) |
-| Multi-arch index digest | sha256:63accabc8546ee6e7dc5c549b8247df5c2517c3dab59cacc08bb6339c288166c |
-| x86_64 digest | sha256:6fc36121889d278cf70d023b873965a9e7cd957635a55fa01fcc48ade981f765 |
-| aarch64 digest | sha256:7b2a3efb7a9978d4bd1063f19d20ebbde90301979e55cdef8f8b193a656cc651 |
+| Multi-arch index digest | sha256:36278f46e5ecffbd4fa48e6f544999b6b566627557d7c1c8fdd783460247abe1 |
+| x86_64 digest | sha256:3c88fb3d415ecc4bef6f77a596df3d25b40912da88a41c8ff322abe99917a9a5 |
+| aarch64 digest | sha256:73bca6b0d0485dccf3b82a5bda5b73777d64db5f8932d284bcdf62d357b59c1b |
 | User | 1000:1000 (non-root) |
 
 Ports (NAS → container):
@@ -50,8 +50,8 @@ Data folders:
 Archives (dist/):
 
 ~~~
-fd7e3b62cf034f869541d5514e1396e5c838495261aaf54bb77675ed9880ff73  ocis_x86_64.tar.gz
-2668d1149e96700e98301646e91a4d5c393bd693405163b254248b827102858b  ocis_aarch64.tar.gz
+405c7ffe782abcdae616a3b7a86c37c18f6257127857fe83ffe7ef88c39a04bd  ocis_x86_64.tar.gz
+e9a98fffda23d5875a5bd9039465d3ba86c7aef992e11912e33ae5e3214f74f1  ocis_aarch64.tar.gz
 ~~~
 
 ## Build and test

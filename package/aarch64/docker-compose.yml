@@ -9,7 +9,7 @@
 
 services:
   ocis:
-    image: owncloud/ocis:8.2.4@sha256:7b2a3efb7a9978d4bd1063f19d20ebbde90301979e55cdef8f8b193a656cc651
+    image: owncloud/ocis:8.2.4@sha256:73bca6b0d0485dccf3b82a5bda5b73777d64db5f8932d284bcdf62d357b59c1b
     container_name: ocis
     restart: unless-stopped
     user: "1000:1000"
@@ -18,6 +18,7 @@ services:
       - -c
       - |
         set -eu
+        umask 077
         cfg=/etc/ocis
         if [ ! -s "$$cfg/ocis-url" ]; then
           printf '%s\n' 'https://localhost:19200' > "$$cfg/ocis-url"
@@ -26,7 +27,9 @@ services:
           umask 077
           p=$$(cat /proc/sys/kernel/random/uuid | tr -d '\n-' | head -c 24)
           printf '%s\n' "$$p" > "$$cfg/admin-password"
+          chmod 600 "$$cfg/admin-password"
           ocis init --insecure true --admin-password "$$p" >/dev/null
+          chmod 600 "$$cfg/ocis.yaml"
         fi
         OCIS_URL=$$(head -n 1 "$$cfg/ocis-url" | tr -d ' \r')
         export OCIS_URL
@@ -37,6 +40,9 @@ services:
       - "OCIS_INSECURE=true"
       - "PROXY_HTTP_ADDR=0.0.0.0:9200"
       - "OCIS_LOG_LEVEL=warn"
+      - "HOME=/var/lib/ocis"
+      - "OCIS_BASE_DATA_PATH=/var/lib/ocis"
+      - "OCIS_CONFIG_DIR=/etc/ocis"
     volumes:
       - /Volume1/DockerAppData/ocis/config:/etc/ocis
       - /Volume1/DockerAppData/ocis/data:/var/lib/ocis
@@ -46,6 +52,8 @@ services:
       timeout: 10s
       retries: 5
       start_period: 60s
+    init: true
+    stop_grace_period: 30s
     cap_drop:
       - ALL
     security_opt:
